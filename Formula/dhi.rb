@@ -5,22 +5,22 @@ class Dhi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.0/dhi_darwin_arm64.tar.gz"
-      sha256 "11b11294c8d9a330cc66c23d307ae59212f7b5a29b8a3c087b5aebe998806cd5"
+      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.1/dhi_darwin_arm64.tar.gz"
+      sha256 "56a9d82000b76fa05ceccf6bd602e70d697ff8eb2af4f584664d31fde131b03e"
     end
     on_intel do
-      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.0/dhi_darwin_amd64.tar.gz"
-      sha256 "ab0409b565849046f4db401fda8c6df2934a6076788c64ae8cae839aedc09233"
+      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.1/dhi_darwin_amd64.tar.gz"
+      sha256 "1ba6616db5df513b251e803f34d6469071be65f9b0b0c908cfba13e4de1b21bd"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.0/dhi_linux_arm64.tar.gz"
-      sha256 "dc0051638136bd2a5454bdaee74f060ae8b372392b003a97c046d9a650de15e5"
+      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.1/dhi_linux_arm64.tar.gz"
+      sha256 "0064fd5d26f4bbef6f3576f3af3bc0505deb81c9b9eb516518387324bfe2dc2d"
     end
     on_intel do
-      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.0/dhi_linux_amd64.tar.gz"
-      sha256 "47a149d71f418dcc8ba7747b2442535362848674b05676adc93ff09d61341ca3"
+      url "https://github.com/drjzlyan/dhi/releases/download/v0.7.1/dhi_linux_amd64.tar.gz"
+      sha256 "223d1e56288f3cf9f4998932ad74201de62e81961f54fcc10a76b297c3d7b20f"
     end
   end
   def install
